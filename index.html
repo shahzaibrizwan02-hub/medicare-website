@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Advanced Healthcare System</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+<i class="fa-solid fa-heart-pulse"></i>
+MediCare
+</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#diseases">Diseases</a></li>
+<li><a href="#emergency">Emergency</a></li>
+<li><a href="#appointment">Appointment</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Advanced Healthcare System</h1>
+
+<p>
+Disease symptoms, treatment,
+medicine guidance,
+emergency support,
+BMI calculator,
+and appointment booking system.
+</p>
+
+<button onclick="scrollDiseases()">
+Explore Diseases
+</button>
+
+</div>
+
+</section>
+
+<section class="search-section">
+
+<h2>Search Disease</h2>
+
+<div class="search-box">
+
+<input type="text"
+id="searchInput"
+placeholder="Search diseases..."
+onkeyup="searchDisease()">
+
+<button>
+<i class="fa-solid fa-magnifying-glass"></i>
+</button>
+
+</div>
+
+</section>
+
+<section class="container" id="diseases">
+
+<div class="grid" id="diseaseGrid">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=1200">
+
+<div class="card-content">
+
+<h2>Diabetes</h2>
+
+<div class="info">
+<h3>Symptoms</h3>
+<p>Frequent urination, thirst, weakness.</p>
+</div>
+
+<div class="info">
+<h3>Causes</h3>
+<p>Insulin resistance, obesity.</p>
+</div>
+
+<div class="info">
+<h3>Treatment</h3>
+<p>Insulin, metformin, exercise.</p>
+</div>
+
+<div class="info">
+<h3>Prevention</h3>
+<p>Healthy diet and exercise.</p>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=1200">
+
+<div class="card-content">
+
+<h2>Asthma</h2>
+
+<div class="info">
+<h3>Symptoms</h3>
+<p>Breathing issues, wheezing.</p>
+</div>
+
+<div class="info">
+<h3>Causes</h3>
+<p>Allergy, pollution.</p>
+</div>
+
+<div class="info">
+<h3>Treatment</h3>
+<p>Inhalers, steroids.</p>
+</div>
+
+<div class="info">
+<h3>Prevention</h3>
+<p>Avoid smoke and dust.</p>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1584515933487-779824d29309?q=80&w=1200">
+
+<div class="card-content">
+
+<h2>Hypertension</h2>
+
+<div class="info">
+<h3>Symptoms</h3>
+<p>Headache, dizziness.</p>
+</div>
+
+<div class="info">
+<h3>Causes</h3>
+<p>Stress, obesity.</p>
+</div>
+
+<div class="info">
+<h3>Treatment</h3>
+<p>ACE inhibitors, exercise.</p>
+</div>
+
+<div class="info">
+<h3>Prevention</h3>
+<p>Reduce salt.</p>
+</div>
+
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="emergency" id="emergency">
+
+<h2>Emergency Contacts</h2>
+
+<div class="emergency-grid">
+
+<div class="em-box">
+<i class="fa-solid fa-truck-medical"></i>
+<h3>Ambulance</h3>
+<p>Edhi Ambulance: 115</p>
+<p>Chhipa Ambulance: 1020</p>
+</div>
+
+<div class="em-box">
+<i class="fa-solid fa-phone"></i>
+<h3>Police</h3>
+<p>Emergency Police: 15</p>
+</div>
+
+<div class="em-box">
+<i class="fa-solid fa-fire-extinguisher"></i>
+<h3>Fire Brigade</h3>
+<p>Fire Emergency: 16</p>
+</div>
+
+<div class="em-box">
+<i class="fa-solid fa-hospital"></i>
+<h3>Hospitals</h3>
+<p>Jinnah Hospital Karachi</p>
+<p>Civil Hospital Karachi</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="bmi">
+
+<h2>BMI Calculator</h2>
+
+<div class="bmi-box">
+
+<input type="number" id="weight" placeholder="Weight in KG">
+
+<input type="number" id="height" placeholder="Height in meters">
+
+<button onclick="calculateBMI()">
+Calculate BMI
+</button>
+
+<div id="result"></div>
+
+</div>
+
+</section>
+
+<section class="appointment" id="appointment">
+
+<h2>Book Appointment</h2>
+
+<form id="appointmentForm">
+
+<input type="text" id="name" placeholder="Your Name" required>
+
+<input type="email" id="email" placeholder="Your Email" required>
+
+<textarea id="message"
+rows="6"
+placeholder="Describe your problem"></textarea>
+
+<button type="submit">
+Submit Appointment
+</button>
+
+</form>
+
+</section>
+
+
+<footer>
+<p>© 2026 MediCare Advanced Healthcare System</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
